@@ -26,7 +26,7 @@
     "@nestjs/common": "12.6.3",
     "@nestjs/core": "12.6.3",
     "@nestjs/platform-express": "12.6.3",
-    "@nestjs/terminus": "12.2.0",
+    "@nestjs/terminus": "12.2.1",
     "elastic-apm-node": "4.19.0",
     "nats": "2.29.3",
     "reflect-metadata": "0.2.2",
