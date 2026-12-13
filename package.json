@@ -30,7 +30,7 @@
     "elastic-apm-node": "4.19.0",
     "nats": "2.29.3",
     "reflect-metadata": "0.2.2",
-    "rimraf": "6.1.4",
+    "rimraf": "6.1.5",
     "rxjs": "7.8.2"
   },
   "devDependencies": {
